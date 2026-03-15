@@ -1,0 +1,112 @@
+🔥 Perfect — you’re taking the **right step**!
+Let’s do this like a real mentor–student evaluation.
+
+I’ll give you:
+
+1. A **realistic DFS problem** (not too hard, not too easy)
+2. Clear **input/output expectations**
+3. A way for me to **evaluate** your implementation and reasoning step by step
+
+---
+
+## 🧮 **Problem: Count Connected Components in an Undirected Graph**
+
+### 🧠 Concept You’ll Use
+
+You’ll apply **DFS (Depth-First Search)** to explore all nodes connected to a starting node — and repeat until all nodes are visited.
+
+---
+
+### 📜 Problem Statement
+
+Given an undirected graph, find the **number of connected components**.
+
+👉 Each connected component is a group of nodes where every node is reachable from any other node in the same group.
+
+---
+
+### 💡 Example 1
+
+**Input:**
+
+```
+Vertices: 6
+Edges: 5
+Connections:
+0 1
+1 2
+3 4
+4 5
+```
+
+**Graph Visualization:**
+
+```
+0 -- 1 -- 2      3 -- 4 -- 5
+```
+
+**Output:**
+
+```
+Number of Connected Components: 2
+```
+
+✅ Explanation:
+
+* Component 1: {0, 1, 2}
+* Component 2: {3, 4, 5}
+
+---
+
+### 📥 Input Format (for you to handle)
+
+You can hardcode or accept as input:
+
+* `n`: number of vertices (0 to n-1)
+* `edges`: list of pairs (u, v)
+
+---
+
+### 🎯 Task
+
+1. Build the graph using an **adjacency list** (you can use `dict[int, set[int]]`).
+2. Implement **DFS** (recursive or iterative) to visit all connected nodes.
+3. Count how many times you start a *new DFS traversal* — that’s your number of connected components.
+
+---
+
+### ⚙️ Expected Function Signature (Example)
+
+```python
+def count_components(n, edges):
+    # your implementation here
+    return number_of_components
+```
+
+---
+
+### 🚀 Challenge Extension (Optional)
+
+After you solve the base version, try this:
+
+* Modify the code to **print all connected components** (list of nodes in each component).
+
+Example output:
+
+```
+Component 1: [0, 1, 2]
+Component 2: [3, 4, 5]
+```
+
+---
+
+Once you write your solution, send me your **code implementation** here.
+Then I’ll:
+
+* Check correctness
+* Evaluate your understanding of **DFS**, **graph representation**, and **visited tracking**
+* Suggest any improvement (if needed)
+
+---
+
+Would you like this to be **recursive DFS**, **iterative DFS**, or you want me to decide randomly for you (like a real interview test)?
